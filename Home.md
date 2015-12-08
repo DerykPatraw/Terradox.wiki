@@ -1,4 +1,4 @@
-****Welcome to the Terradox wiki!
+_Welcome to the Terradox wiki!_
 
 **Cloning a file from the online directory:**
 
