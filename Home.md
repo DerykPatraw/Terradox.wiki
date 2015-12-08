@@ -1,0 +1,15 @@
+Welcome to the Terradox wiki!
+
+Cloning a file:
+
+Saving progress:
+1) Create a new branch for the part of the project you're working on through the main Terradox page. (Skip this step if a branch has been made)
+2) Open git bash. Pull (git pull nameofbranchhere) the current, uploaded version of the branch. If changes have been made to other aspects of the game and pushed to the master, use git pull origin master instead.
+3) Type git add . (include the .) to add all your changes.
+4) Type git commit -m "Message about your changes here" to commit the changes for the push
+5) Type git push nameofbranchhere to move all changes into the online repository
+If (AND ONLY IF) you are finished working on the branch AND integration of your changes and your branch INTO THE CURRENT VERSION OF THE GAME (git pull origin master) doesn't create any issues:
+6) Make sure all your changes are added and committed (use git status to verify) 
+7) Type git push origin master to save your changes to the working version of the game on the online repository. 
+
+Note: IF YOU BREAK THE CODE AND THE MAIN GAME (master branch) CRASHES OR FAILS TO LOAD (due to a misuse of git push origin master), YOU ARE RESPONSIBLE FOR FIXING IT AND BRINGING DONUTS TO THE NEXT MEETING (Since there are only two of us I could have told you this in person but I thought this would be more amusing)
