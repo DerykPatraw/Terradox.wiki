@@ -6,9 +6,9 @@ Saving progress:
 
 Note: This assumes that you have correctly identified the project file (cd path/to/file) and have correctly linked to the online repository (git remote add origin https://github.com/DerykPatraw/Terradox.git)
 
-1) Create a new branch for the part of the project you're working on through the main Terradox page. (Skip this step if a branch has been made)
+1) Create a new branch for the part of the project you're to be working on (i.e. Flashlight script, movement, camera, pause menu, etc.) through the main Terradox page. (Skip this step if a branch has been made)
 
-2) Open git bash. Pull (git pull nameofbranchhere) the current, online version of the branch. If changes have been made to other aspects of the game and pushed to the master, use git pull origin master instead.
+2) Open git bash. Pull (git pull nameofbranchhere) the current, online version of the branch. If changes have been made to other aspects of the game (i.e. branches other than the one you are currently working on) and pushed to the master, use git pull origin master instead, in order to update all your files.
 
 3) Type git add . (include the .) to add all your changes.
 
