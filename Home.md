@@ -1,8 +1,8 @@
-Welcome to the Terradox wiki!
+****Welcome to the Terradox wiki!
 
-Cloning a file from the online directory:
+**Cloning a file from the online directory:**
 
-Saving progress:
+**Saving progress:**
 
 Note: This assumes that you have correctly identified the project file (cd path/to/file) and have correctly linked to the online repository (git remote add origin https://github.com/DerykPatraw/Terradox.git)
 
