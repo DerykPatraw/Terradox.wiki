@@ -2,6 +2,14 @@
 
 **Cloning a file from the online directory:**
 
+Note: Simple process, but haven't tested it yet. Just go into git bash and type:
+
+git clone https://github.com/DerykPatraw/Terradox.git 
+
+Note: If you wish to change the name of the file to something other than Terradox (why would you? Awesome name.) then type:
+
+git clone https://github.com/DerykPatraw/Terradox.git nameoffilehere
+
 **Saving progress:**
 
 Note: This assumes that you have correctly identified the project file (cd path/to/file) and have correctly linked to the online repository (git remote add origin https://github.com/DerykPatraw/Terradox.git)
