@@ -8,7 +8,7 @@ Note: This assumes that you have correctly identified the project file (cd path/
 
 1) Create a new branch for the part of the project you're to be working on (i.e. Flashlight script, movement, camera, pause menu, etc.) through the main Terradox page. (Skip this step if a branch has been made)
 
-2) Open git bash. Pull (git pull nameofbranchhere) the current, online version of the branch. If changes have been made to other aspects of the game (i.e. branches other than the one you are currently working on) and pushed to the master, use git pull origin master instead, in order to update all your files.
+2) Open git bash. Pull (git pull nameofbranchhere) the current, online version of the branch. If changes have been made to other aspects of the game (i.e. branches other than the one you are currently working on) and pushed to the master, use git pull origin master first, in order to update all your files. If you are unsure whether or not changes have been pushed to the master, check the recent contributions on the Terradox page or just git pull origin master to be on the safe side.
 
 3) Type git add . (include the .) to add all your changes.
 
