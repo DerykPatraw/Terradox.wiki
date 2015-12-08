@@ -3,6 +3,7 @@ Welcome to the Terradox wiki!
 Cloning a file:
 
 Saving progress:
+
 1) Create a new branch for the part of the project you're working on through the main Terradox page. (Skip this step if a branch has been made)
 
 2) Open git bash. Pull (git pull nameofbranchhere) the current, uploaded version of the branch. If changes have been made to other aspects of the game and pushed to the master, use git pull origin master instead.
