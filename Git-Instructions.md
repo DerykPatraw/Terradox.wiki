@@ -6,8 +6,6 @@ Note: If you are planning to do steps 1 and 2 at the same time, use git checkout
 
 1) Open git bash and type git branch nameofbranchhere
 
-Note: If you want to delete a branch, type git branch -d nameofbranchhere to delete normally, or type git branch -D nameofbranchhere to force delete the branch, losing any uncommitted changes.
-
 2) Check out (begin working on) the new branch by typing git checkout nameofexistingbranchhere
 
 Note: This will NOT work if you have created this branch on the remote. Remember to do step 1 in git bash to create the branch locally in order to do step 2
@@ -46,6 +44,20 @@ We want to avoid the three-way commit as much as possible, so unless we need to,
 
 For help on resolving conflicts, go to [this site](https://www.atlassian.com/git/tutorials/using-branches/git-merge).
 
+**Deleting branches**
+
+If you are finished working on a branch and want to free up clutter (although you really SHOULD keep all branches that aren't tests or minor bug fixes), then use the below strategies to delete your local and remote branch. BE SURE TO DO BOTH unless you have some reason for deleting only one.
+
+If the branch is local (i.e. not the one on the website):
+
+1) type git branch -d nameofbranchhere
+
+Note: If that doesn't work, then your branch has not been committed and merged with the master. If you still want to go through with the deletion, type git branch -D nameofbranchhere to force delete the branch.
+
+If the branch is remote (i.e. on the website):
+
+1) type git push origin :nameofbranchtodeletehere
+
 **Cloning a file from the online directory:**
 
 git clone https://github.com/DerykPatraw/Terradox.git 
@@ -68,7 +80,7 @@ Note: This assumes that you have correctly identified the project file (cd path/
 
 5) Type git push nameofbranchhere to move all changes into the online repository
 
-If (AND ONLY IF) you are finished working on the branch AND integration of your changes and your branch INTO THE CURRENT VERSION OF THE GAME (git pull origin master) doesn't create any issues:
+If (AND ONLY IF) you are finished working on the branch AND integration of your changes and your branch INTO THE CURRENT VERSION OF THE GAME (git merge nameofbranchhere) doesn't create any issues:
 
 6) Make sure all your changes are added and committed (use git status to verify) 
 
