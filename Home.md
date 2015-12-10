@@ -10,7 +10,7 @@ Note: If you want to delete a branch, type git branch -d nameofbranchhere to del
 
 2) Check out (begin working on) the new branch by typing git checkout nameofexistingbranchhere
 
-Note: When you use git checkout, you will now be working in the new branch. If you use git add, git pull, git commit, git push, etc., the changes will be made to the new branch. BE SURE THAT YOU ARE NOT WORKING IN THE MASTER. You can check by typing git branch to see your existing branches. To switch back to the master, just type git checkout master to return.
+Note: When you use git checkout, you will now be working in the new branch. If you use git add, git pull, git commit, git push, etc., the changes will be made to the new branch. BE SURE THAT YOU ARE NOT WORKING IN THE MASTER. You can check by typing git branch to see your existing branches; the one you are working on will be highlighted green. To switch back to the master, just type git checkout master to return.
 
 Note: This will NOT work if you have created this branch on the remote. Remember to do step 1 in git bash to create the branch locally in order to do step 2
 
