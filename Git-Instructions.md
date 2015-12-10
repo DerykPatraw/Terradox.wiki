@@ -24,11 +24,17 @@ Note: For convenience purposes, ALWAYS name the local branch the same as the onl
 
 Only for when you are ready to merge your branch with the master. BE SURE THAT YOUR CODE DOES NOT CONFLICT WITH THE MASTER BRANCH. This should only be a problem if changes have been made to the master since you have started working on your branch. 
 
-Note: If you are merging to the master, make sure you are in the master (git checkout master) and specifying the branch you want to merge into the master. If you are merging into a branch (DO NOT DO YET, HAVEN'T TESTED. To make sure that the merge will work successfully before editing the master), then vice versa.
+Note: If you are merging to the master, make sure you are in the master (git checkout master) and specifying the branch you want to merge into the master. 
 
 1) Type git merge --no-ff nameofbranchhere
 
 Note: If the change is minor (such as a small bug fix), type git merge nameofbranch instead. The above mentioned line is to note the commit for finding it later. 
+
+Note: It will merge here, and you can test the changes before committing and pushing. MAKE SURE THE MERGE WORKS. If it does not work, DO NOT PUSH TO THE MASTER. Fix the issues first.
+
+2) Type git commit -m "Merge message here"
+
+3) Type git push origin master to finalize the changes to the master.
 
 The above code will work one of two ways:
 
