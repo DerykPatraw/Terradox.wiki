@@ -10,7 +10,7 @@ Note: If you are planning to do steps 1 and 2 at the same time, use git checkout
 
 Note: This will NOT work if you have created this branch on the remote. Remember to do step 1 in git bash to create the branch locally in order to do step 2
 
-Note: When you use git checkout, you will now be working in the new branch. If you use git add, git pull, git commit, git push, etc., the changes will be made to the new branch. BE SURE THAT YOU ARE NOT WORKING IN THE MASTER. You can check by typing git branch to see your existing branches; the one you are working on will be highlighted green. To switch back to the master, just type git checkout master to return.
+Note: When you use git checkout, you will now be working in the new branch. If you use git add, git pull, git commit, git push, etc., the changes will be made to the new branch. BE SURE THAT YOU ARE NOT WORKING IN THE MASTER. You can check by typing git branch to see your existing branches; the one you are working on will be highlighted green, and should also be in parentheses and colored teal located to the right of your cd. To switch back to the master, just type git checkout master to return.
 
 3) Make an online repository of your branch by going to [the Terradox main page](https://github.com/DerykPatraw/Terradox.git) and typing in the name of the new branch by clicking the Branch: drop down menu and typing the name in the search bar below. Click create at the bottom of the menu.
 
