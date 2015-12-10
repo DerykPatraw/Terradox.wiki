@@ -1,5 +1,11 @@
 _Welcome to the Terradox wiki!_
 
+**Creating a local branch**
+
+1) Open git bash and type git branch nameofbranchhere
+
+Note: If you want to delete a branch, type git branch -d nameofbranchhere to delete normally, or type git branch -D nameofbranchhere to force delete the branch, losing any uncommitted changes.
+
 **Cloning a file from the online directory:**
 
 Note: Simple process, but haven't tested it yet. Just go into git bash and type:
