@@ -1,6 +1,6 @@
 _Welcome to the Terradox wiki!_
 
-**Creating a local branch**
+**Creating a branch**
 
 Note: If you are planning to do steps 1 and 2 at the same time, use git checkout -b nameofnewbranchhere to name a branch and begin using it.
 
