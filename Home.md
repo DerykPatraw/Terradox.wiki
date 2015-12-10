@@ -2,9 +2,35 @@ _Welcome to the Terradox wiki!_
 
 **Creating a local branch**
 
+Note: If you are planning to do steps 1 and 2 at the same time, use git checkout -b nameofnewbranchhere to name a branch and begin using it.
+
 1) Open git bash and type git branch nameofbranchhere
 
 Note: If you want to delete a branch, type git branch -d nameofbranchhere to delete normally, or type git branch -D nameofbranchhere to force delete the branch, losing any uncommitted changes.
+
+2) Check out (begin working on) the new branch by typing git checkout nameofexistingbranchhere
+
+Note: When you use git checkout, you will now be working in the new branch. If you use git add, git pull, git commit, git push, etc., the changes will be made to the new branch. BE SURE THAT YOU ARE NOT WORKING IN THE MASTER. You can check by typing git branch to see your existing branches. To switch back to the master, just type git checkout master to return.
+
+Note: This will NOT work if you have created this branch on the remote. Remember to do step 1 in git bash to create the branch locally in order to do step 2
+
+**Merging Branches**
+
+Only for when you are ready to merge your branch with the master. BE SURE THAT YOUR CODE DOES NOT CONFLICT WITH THE MASTER BRANCH. This should only be a problem if changes have been made to the master since you have started working on your branch.
+
+1) Type git merge --no-ff nameofbranchhere
+
+Note: If the change is minor (such as a small bug fix), type git merge nameofbranch instead. The above mentioned line is to note the commit for finding it later. 
+
+The above code will work one of two ways:
+
+1) A fast-forward commit (which is done only if changes to the master HAVE NOT been made since the creation of the branch), and should never pose problems or conflicts 
+
+2) A three-way commit, which will try to merge your branch changes to the changes on the master (which you can imagine may cause problems) 
+
+We want to avoid the three-way commit as much as possible, so unless we need to, try to work on one branch at a time.
+
+For help on resolving conflicts, go to [this site](https://www.atlassian.com/git/tutorials/using-branches/git-merge).
 
 **Cloning a file from the online directory:**
 
