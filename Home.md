@@ -22,7 +22,9 @@ Note: For convenience purposes, ALWAYS name the local branch the same as the onl
 
 **Merging Branches**
 
-Only for when you are ready to merge your branch with the master. BE SURE THAT YOUR CODE DOES NOT CONFLICT WITH THE MASTER BRANCH. This should only be a problem if changes have been made to the master since you have started working on your branch.
+Only for when you are ready to merge your branch with the master. BE SURE THAT YOUR CODE DOES NOT CONFLICT WITH THE MASTER BRANCH. This should only be a problem if changes have been made to the master since you have started working on your branch. 
+
+Note: If you are merging to the master, make sure you are in the master (git checkout master) and specifying the branch you want to merge into the master. If you are merging into a branch (DO NOT DO YET, HAVEN'T TESTED. To make sure that the merge will work successfully before editing the master), then vice versa.
 
 1) Type git merge --no-ff nameofbranchhere
 
