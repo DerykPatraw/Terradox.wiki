@@ -40,7 +40,7 @@ The above code will work one of two ways:
 
 2) A three-way commit, which will try to merge your branch changes to the changes on the master (which you can imagine may cause problems) 
 
-Note: So long as we are always working on different scripts, different scenes, etc., then a three way commit shouldn't be a problem either.
+Note: So long as we are always working on different scripts, different scenes, etc., then a three way commit shouldn't be a problem either. This hasn't been tested. 
 
 We want to avoid the three-way commit as much as possible, so unless we need to, try to work on one branch at a time.
 
