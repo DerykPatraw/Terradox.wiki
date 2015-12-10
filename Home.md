@@ -34,8 +34,6 @@ For help on resolving conflicts, go to [this site](https://www.atlassian.com/git
 
 **Cloning a file from the online directory:**
 
-Note: Simple process, but haven't tested it yet. Just go into git bash and type:
-
 git clone https://github.com/DerykPatraw/Terradox.git 
 
 Note: If you wish to change the name of the file to something other than Terradox (why would you? Awesome name.) then type:
