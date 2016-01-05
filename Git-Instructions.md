@@ -1,5 +1,19 @@
 _Welcome to the Terradox wiki!_
 
+**Deleting from the online repository**
+
+(Chris, you pushed an extra file onto the Github master. I had to delete it. This is how.)
+
+1) Open git bash and connect to the master (teal "(master)" on the right hand side of the directory)
+
+2) -(If it's a file) git rm pathtofilehere
+
+-(If it's a folder) git rm -r pathtofolderhere
+
+3) git commit -m "reason for deleting file from repo"
+
+4) git push origin branchnamehere (probably master)
+
 **Creating a branch**
 
 Note: If you are planning to do steps 1 and 2 at the same time, use git checkout -b nameofnewbranchhere to name a branch and begin using it.
